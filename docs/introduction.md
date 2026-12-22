@@ -10,3 +10,4 @@ It serves as a quick reference for both new contributors and maintainers.
 Example Commands
 - `git status`
 - `git switch -c feature/introduction`
+- `git log --oneline --graph`
