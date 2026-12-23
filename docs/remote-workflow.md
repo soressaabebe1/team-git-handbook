@@ -9,3 +9,21 @@ git push origin main
 
 # Download and merge the latest changes from the remote 'main' branch
 git pull origin main
+
+# Add a new remote connection named 'origin'
+git remote add origin https://github.com
+
+# List all configured remotes along with their fetch/push URLs
+git remote -v
+
+# Push a new local branch and set its upstream tracking reference
+git push -u origin feature-login
+
+# Pull changes using rebase instead of a merge commit to keep history linear
+git pull --rebase origin main
+
+# Push all local tags to the remote repository
+git push origin --tags
+
+# Remove a remote branch
+git push origin --delete old-branch
