@@ -11,3 +11,5 @@ Example Commands
 ```bash
 git status
 git add docs/basic-commands.md
+git commit -m "Add basic commands page" 
+```
